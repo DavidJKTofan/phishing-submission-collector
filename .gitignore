@@ -180,3 +180,4 @@ GEMINI.md
 
 # wrangler check startup output
 *.cpuprofile
+/.claude
